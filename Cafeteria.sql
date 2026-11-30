@@ -1,0 +1,14 @@
+CREATE DATABASE IF NOT EXISTS cafeteria_db
+    CHARACTER SET utf8mb4
+    COLLATE utf8mb4_general_ci;
+
+USE cafeteria_db;
+
+CREATE TABLE IF NOT EXISTS mensajes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    correo VARCHAR(150) NOT NULL,
+    asunto VARCHAR(150) NOT NULL,
+    mensaje TEXT NOT NULL,
+    fecha TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
